@@ -11,3 +11,5 @@ $PIR = PIR_1  \land  PIR_2$
 
 ...only then, may the alarm be played until it's end: 
 $ADKEY1 = \overline{PIR \land BUSY}$
+
+![schematic](alarm.png)
